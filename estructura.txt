@@ -1,0 +1,7 @@
+proyecto/
+├── menu.html
+├── crear.php
+├── listar.php
+├── editar.php
+├── eliminar.php
+└── (base de datos: coches)
